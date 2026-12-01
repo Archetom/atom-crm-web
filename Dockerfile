@@ -11,7 +11,7 @@ RUN npm install --global "$(node -p 'require("./package.json").packageManager')"
 COPY . .
 RUN pnpm build
 
-FROM nginx:1.31.8-alpine
+FROM nginx:1.31.10-alpine
 
 COPY --from=build /app/build/nginx/default.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /app/build/client /usr/share/nginx/html
