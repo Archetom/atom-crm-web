@@ -34,7 +34,7 @@
     "@tanstack/react-query": "5.105.0",
     "antd": "6.6.8",
     "dayjs": "1.11.23",
-    "isbot": "5.2.2",
+    "isbot": "5.2.4",
     "openapi-fetch": "0.17.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
